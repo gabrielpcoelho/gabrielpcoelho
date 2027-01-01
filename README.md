@@ -53,7 +53,6 @@
 
 - [web-crawler](https://github.com/gabrielpcoelho/web-crawler): coleta os artigos do BRACIS (2023 a 2025) e compara modelagem de tópicos com NMF e BERTopic.
 - [bank-marketing-crisp-dm](https://github.com/gabrielpcoelho/bank-marketing-crisp-dm): prevê a adesão de clientes em campanhas bancárias com CRISP-DM e XGBoost.
-- [Repellents](https://github.com/gabrielpcoelho/Repellents): curadoria de dados e comparação de descritores moleculares de repelentes e inseticidas.
 - Predição de peptídeos de Quorum Sensing: projeto em equipe (PIBIC/CNPq). Trabalhei na extração de *fingerprints* moleculares e na revisão do treinamento dos modelos.
 
 **Ensino**
