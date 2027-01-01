@@ -25,6 +25,12 @@
 - 📐 Base sólida em modelagem matemática e computação de alto desempenho (HPC/GPU).
 - 🌎 Santarém, PA — Brasil.
 
+### 📄 Artigos publicados
+
+- Oliveira, E. C. L.; Auzier, J.; **Coelho, G. P.** *et al.* *"Navigating in the chemical space of peptides: computational strategies and molecular features to unveil their functional and drug-like properties."* Phys. Chem. Chem. Phys. (PCCP), 2026, 28(19), 11519–11545. [DOI: 10.1039/d5cp04611d](https://doi.org/10.1039/d5cp04611d)
+- **Coelho, G. P.**; Araujo, L. M.; Meneses, A. A. M. *"Analysis of a Generative Adversarial Network and a Denoising Diffusion Probabilistic Model for the Design of Nuclear Reactor Loading Patterns."* ENIAC 2026, p. 1580–1591. [Artigo na SBC OpenLib](https://sol.sbc.org.br/index.php/eniac/article/view/46907)
+- **Coelho, G. P.**; Nagata, K. M. R.; Machado, C. J. F.; Sousa, E. S.; Souza Farias, S. A.; Mancuso, S. *"Proposta e aplicação de uma atividade interdisciplinar baseada na Teoria da Situação Didática Contextualizada no Jogo de Bilhar."* Revista do Instituto GeoGebra Internacional de São Paulo, 2026, 15(2), 27–41. [DOI: 10.23925/2237-9657.2026.v15i2p027-041](https://doi.org/10.23925/2237-9657.2026.v15i2p027-041)
+
 ### 🧰 Tecnologias & Ferramentas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -58,8 +64,3 @@
 
 - [tutorialclustersd](https://github.com/gabrielpcoelho/tutorialclustersd): guia de uso do supercomputador SDumont (LNCC).
 - [MatrizProduct](https://github.com/gabrielpcoelho/MatrizProduct): ferramenta interativa para aprender multiplicação de matrizes passo a passo.
-
-### 📄 Produção Científica
-
-- Oliveira, E. C. L.; Auzier, J.; **Coelho, G. P.** *et al.* *"Navigating in the chemical space of peptides: computational strategies and molecular features to unveil their functional and drug-like properties."* Phys. Chem. Chem. Phys. (PCCP), 2026, 28(19), 11519–11545. [DOI: 10.1039/d5cp04611d](https://doi.org/10.1039/d5cp04611d)
-- **Coelho, G. P.**; Araujo, L. M.; Meneses, A. A. M. *"Analysis of a Generative Adversarial Network and a Denoising Diffusion Probabilistic Model for the Design of Nuclear Reactor Loading Patterns."* ENIAC 2026, p. 1580–1591. [Artigo na SBC OpenLib](https://sol.sbc.org.br/index.php/eniac/article/view/46907)
